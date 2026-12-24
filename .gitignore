@@ -1,0 +1,7 @@
+transcripts/*
+!transcripts/.gitkeep
+knowledge_base/private/
+.env
+.env.*
+__pycache__/
+*.vtt

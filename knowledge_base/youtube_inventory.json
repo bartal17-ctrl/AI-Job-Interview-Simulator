@@ -1,0 +1,374 @@
+[
+  {
+    "id": "Y01",
+    "title": "Deep Dive into LLMs like ChatGPT",
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+    "selected": "7xTGNNLPyMI.en-orig.vtt",
+    "variants": [
+      "7xTGNNLPyMI.en-orig.vtt",
+      "7xTGNNLPyMI.en.vtt"
+    ],
+    "first": "00:00:00.719",
+    "last": "03:31:24.319",
+    "word_count": 41116,
+    "sha256": "2d23be7effd0ba546f8fd9da6b6d5f6713e648ada6ce1105914b87b7af8b0cec",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y02",
+    "title": "How Large Language Models Work",
+    "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+    "selected": "5sLYAQS9sWQ.en-US.vtt",
+    "variants": [
+      "5sLYAQS9sWQ.en-US.vtt"
+    ],
+    "first": "00:00:00.187",
+    "last": "00:05:23.497",
+    "word_count": 731,
+    "sha256": "cce06d92fa927b30144662c46a3fd8d1cb184fadc7b6ad4578dc6c4d7ab8d43e",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y03",
+    "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+    "url": "https://www.youtube.com/watch?v=qYNweeDHiyU",
+    "selected": "qYNweeDHiyU.en-US.vtt",
+    "variants": [
+      "qYNweeDHiyU.en-orig.vtt",
+      "qYNweeDHiyU.en-US.vtt",
+      "qYNweeDHiyU.en.vtt"
+    ],
+    "first": "00:00:00.030",
+    "last": "00:09:54.929",
+    "word_count": 1766,
+    "sha256": "3b975d2366795102b2d45a3674491cabec4aaaa858c4f83db81b20a30ad514de",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y04",
+    "title": "What are Transformers?",
+    "url": "https://www.youtube.com/watch?v=ZXiruGOCn9s",
+    "selected": "ZXiruGOCn9s.en-US.vtt",
+    "variants": [
+      "ZXiruGOCn9s.en-orig.vtt",
+      "ZXiruGOCn9s.en-US.vtt",
+      "ZXiruGOCn9s.en.vtt"
+    ],
+    "first": "00:00:01.440",
+    "last": "00:05:49.018",
+    "word_count": 726,
+    "sha256": "c3aa0199b5d2700e1e95f1e7d23fc582a362c6ced00d944d8f76eb5b663fee9c",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y05",
+    "title": "What is a Context Window? Unlocking LLM Secrets",
+    "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM",
+    "selected": "-QVoIxEpFkM.en.vtt",
+    "variants": [
+      "-QVoIxEpFkM.en.vtt"
+    ],
+    "first": "00:00:00.390",
+    "last": "00:11:18.399",
+    "word_count": 1415,
+    "sha256": "5c547e2250b9897bb659b1ded15b5983dd16390638ef738c39a2eb17bbb25923",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y06",
+    "title": "Why Large Language Models Hallucinate",
+    "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0",
+    "selected": "cfqtFvWOfg0.en.vtt",
+    "variants": [
+      "cfqtFvWOfg0.en.vtt"
+    ],
+    "first": "00:00:00.300",
+    "last": "00:09:35.220",
+    "word_count": 1301,
+    "sha256": "1a3aed8df87fb4f64739e99ccb9274e86bd0340ac9573f7f1f8c535b000fef9f",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y07",
+    "title": "AI Agents vs Business Rules: Which Should Make Decisions?",
+    "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4",
+    "selected": "i1ZmNUbRGD4.en.vtt",
+    "variants": [
+      "i1ZmNUbRGD4.en-orig.vtt",
+      "i1ZmNUbRGD4.en.vtt"
+    ],
+    "first": "00:00:00.030",
+    "last": "00:10:12.320",
+    "word_count": 1412,
+    "sha256": "193baa30725a01d9de1b91f98c5816ecdf9909c563e55a7e52e4d80c761e5b88",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y08",
+    "title": "What are Word Embeddings?",
+    "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4",
+    "selected": "wgfSDrqYMJ4.en.vtt",
+    "variants": [
+      "wgfSDrqYMJ4.en.vtt"
+    ],
+    "first": "00:00:00.200",
+    "last": "00:08:28.040",
+    "word_count": 1147,
+    "sha256": "92cac89ff6f55e5af76cbbcbe10ddf596df15bd5217440eb9a1ece14ea95efdb",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y09",
+    "title": "What is a Vector Database?",
+    "url": "https://www.youtube.com/watch?v=t9IDoenf-lo",
+    "selected": "t9IDoenf-lo.en-US.vtt",
+    "variants": [
+      "t9IDoenf-lo.en-orig.vtt",
+      "t9IDoenf-lo.en-US.vtt",
+      "t9IDoenf-lo.en.vtt"
+    ],
+    "first": "00:00:00.300",
+    "last": "00:08:10.250",
+    "word_count": 1283,
+    "sha256": "7a8b5503d34b2723ef07af15cb2f5af7c83a4d483332cca5fb24967c3549ed20",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y10",
+    "title": "What is Retrieval-Augmented Generation?",
+    "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+    "selected": "T-D1OfcDW1M.en.vtt",
+    "variants": [
+      "T-D1OfcDW1M.en.vtt"
+    ],
+    "first": "00:00:00.060",
+    "last": "00:06:26.220",
+    "word_count": 1062,
+    "sha256": "893d12f91a0b02a0970b2b76572432db5d6cc34cf68e8e294d1f8a4a49dbed1c",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y11",
+    "title": "Context Engineering vs. Prompt Engineering",
+    "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8",
+    "selected": "vD0E3EUb8-8.en.vtt",
+    "variants": [
+      "vD0E3EUb8-8.en-orig.vtt",
+      "vD0E3EUb8-8.en.vtt"
+    ],
+    "first": "00:00:00.160",
+    "last": "00:07:39.880",
+    "word_count": 1091,
+    "sha256": "d9d2cbcd49d80f1ccd6ce8a6cca258828f677a70d027d15bf8f7ac2fd06aa0e3",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y12",
+    "title": "What is Tool Calling? Connecting LLMs to Your Data",
+    "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k",
+    "selected": "h8gMhXYAv1k.en.vtt",
+    "variants": [
+      "h8gMhXYAv1k.en-orig.vtt",
+      "h8gMhXYAv1k.en.vtt"
+    ],
+    "first": "00:00:00.240",
+    "last": "00:04:44.420",
+    "word_count": 771,
+    "sha256": "87aa1bf6a8a69519c450e7f68647cabcb874f4280a8497b82dd7c71086c6c364",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y13",
+    "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+    "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY",
+    "selected": "7j1t3UZA1TY.en.vtt",
+    "variants": [
+      "7j1t3UZA1TY.en.vtt"
+    ],
+    "first": "00:00:00.100",
+    "last": "00:12:58.440",
+    "word_count": 1724,
+    "sha256": "7119e985a5253abd738096431177165587ab9e3bb2cba778d3d27cf8a44cfe1a",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y14",
+    "title": "What are AI Agents?",
+    "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI",
+    "selected": "F8NKVhkZZWI.en.vtt",
+    "variants": [
+      "F8NKVhkZZWI.en-orig.vtt",
+      "F8NKVhkZZWI.en.vtt"
+    ],
+    "first": "00:00:00.456",
+    "last": "00:12:18.565",
+    "word_count": 1991,
+    "sha256": "a572a0c5df669d434966091c9b9291c3c9b53df18eabe2f492a4a86af4abab2f",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y15",
+    "title": "Building AI Agents for Real-World Problems & Workflows",
+    "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k",
+    "selected": "4Vg2aVtrX8k.en.vtt",
+    "variants": [
+      "4Vg2aVtrX8k.en-orig.vtt",
+      "4Vg2aVtrX8k.en.vtt"
+    ],
+    "first": "00:00:00.170",
+    "last": "00:07:41.040",
+    "word_count": 738,
+    "sha256": "6a7cee0dd23f71c85e259cc0638ce7a2b594e900d51d578ae0cd3061b8f7a080",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y16",
+    "title": "What AI Agent Skills Are and How They Work",
+    "url": "https://www.youtube.com/watch?v=Lg-meK5IU8Q",
+    "selected": "Lg-meK5IU8Q.en.vtt",
+    "variants": [
+      "Lg-meK5IU8Q.en-orig.vtt",
+      "Lg-meK5IU8Q.en.vtt"
+    ],
+    "first": "00:00:00.320",
+    "last": "00:12:15.680",
+    "word_count": 1504,
+    "sha256": "9e9f38ec506275d4c9edb6e204b9bb2d92949f77aedd0a6f2fd9b1648ecf6fa5",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y17",
+    "title": "The Four Types of Memory Every AI Agent Needs",
+    "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+    "selected": "BacJ6sEhqMo.en.vtt",
+    "variants": [
+      "BacJ6sEhqMo.en-orig.vtt",
+      "BacJ6sEhqMo.en.vtt"
+    ],
+    "first": "00:00:00.370",
+    "last": "00:10:41.030",
+    "word_count": 1469,
+    "sha256": "f30da3b1b6f0148707530e8eefd13079496604efdcd9b3f2b17945398353c975",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y18",
+    "title": "What Are Large Reasoning Models?",
+    "url": "https://www.youtube.com/watch?v=enLbj0igyx4",
+    "selected": "enLbj0igyx4.en.vtt",
+    "variants": [
+      "enLbj0igyx4.en-orig.vtt",
+      "enLbj0igyx4.en.vtt"
+    ],
+    "first": "00:00:00.080",
+    "last": "00:08:26.400",
+    "word_count": 1160,
+    "sha256": "ba1da2566522e6dda7f1420b9a72983cea138be9c2138cc14bef0b0b78ff078f",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y19",
+    "title": "What Is an AI Stack?",
+    "url": "https://www.youtube.com/watch?v=RRKwmeyIc24",
+    "selected": "RRKwmeyIc24.en.vtt",
+    "variants": [
+      "RRKwmeyIc24.en-orig.vtt",
+      "RRKwmeyIc24.en.vtt"
+    ],
+    "first": "00:00:00.400",
+    "last": "00:08:53.296",
+    "word_count": 1241,
+    "sha256": "53ed7d034943cdc97cfeab048413dd6a325d42db68ea6944fd63846565ef8c25",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y20",
+    "title": "What Is a Prompt Injection Attack?",
+    "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA",
+    "selected": "jrHRe9lSqqA.en-US.vtt",
+    "variants": [
+      "jrHRe9lSqqA.en-orig.vtt",
+      "jrHRe9lSqqA.en-US.vtt",
+      "jrHRe9lSqqA.en.vtt"
+    ],
+    "first": "00:00:00.520",
+    "last": "00:10:56.600",
+    "word_count": 2052,
+    "sha256": "acf8d5480e035f62e695da4295cd914abbcc69a0e9178a1677342eaeb121faef",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y21",
+    "title": "What are Large Language Model Benchmarks?",
+    "url": "https://www.youtube.com/watch?v=kDY4TodQwbg",
+    "selected": "kDY4TodQwbg.en-US.vtt",
+    "variants": [
+      "kDY4TodQwbg.en-US.vtt"
+    ],
+    "first": "00:00:00.180",
+    "last": "00:06:10.413",
+    "word_count": 919,
+    "sha256": "1d48bc0282d473f491907fc210675bab1af8436860465cf53583d61e141b10ce",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y22",
+    "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+    "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y",
+    "selected": "trfUBIDeI1Y.en.vtt",
+    "variants": [
+      "trfUBIDeI1Y.en.vtt"
+    ],
+    "first": "00:00:00.100",
+    "last": "00:05:56.580",
+    "word_count": 936,
+    "sha256": "256acb08a281f5a343572ebee0d80365680dbc698f5631484a037ad1caf57e34",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y23",
+    "title": "What is Explainable AI?",
+    "url": "https://www.youtube.com/watch?v=jFHPEQi55Ko",
+    "selected": "jFHPEQi55Ko.en-US.vtt",
+    "variants": [
+      "jFHPEQi55Ko.en-US.vtt"
+    ],
+    "first": "00:00:00.840",
+    "last": "00:07:25.420",
+    "word_count": 925,
+    "sha256": "0aa5671b42770675a73a3250767bfd7dab4446cf6598f11906271b236b2d52e5",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y24",
+    "title": "What is Synthetic Data?",
+    "url": "https://www.youtube.com/watch?v=HIusawrGBN4",
+    "selected": "HIusawrGBN4.en-US.vtt",
+    "variants": [
+      "HIusawrGBN4.en-orig.vtt",
+      "HIusawrGBN4.en-US.vtt",
+      "HIusawrGBN4.en.vtt"
+    ],
+    "first": "00:00:01.455",
+    "last": "00:06:37.660",
+    "word_count": 919,
+    "sha256": "fd5f39a0bdb6689f1e022f9b3a0d852440f3719937ffc7afffebf908da196ab6",
+    "status": "caption track available; audio completeness not independently verified"
+  },
+  {
+    "id": "Y25",
+    "title": "Select the right AI use case for your business",
+    "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A",
+    "selected": "C1ecR-sIE1A.en-US.vtt",
+    "variants": [
+      "C1ecR-sIE1A.en-orig.vtt",
+      "C1ecR-sIE1A.en-US.vtt",
+      "C1ecR-sIE1A.en.vtt"
+    ],
+    "first": "00:00:00.000",
+    "last": "00:03:40.799",
+    "word_count": 683,
+    "sha256": "142134fe237bb17b7bb8c73a2e5e89e102c6c9cf7f388579328a6e7756a9355d",
+    "status": "caption track available; audio completeness not independently verified"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "Y01",
+    "title": "Deep Dive into LLMs like ChatGPT",
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+    "anchor": "00:10:46; 01:09:34; 02:08:00; 03:00:04",
+    "note": "Tokenization trades vocabulary size for shorter symbol sequences (byte-pair encoding is an example). An LM generates sequentially, selecting successive tokens. Pretraining produces continuation behavior; supervised post-training shapes an assistant. Preference comparisons can supply training signals even when people cannot write an ideal answer.",
+    "question": "How does training turn a text continuation model into an assistant?",
+    "rubric": "Distinguish prediction of subsequent tokens, pretraining, and supervised/post-training or preference feedback; avoid assuming training makes outputs true.",
+    "level": "basic"
+  },
+  {
+    "id": "Y02",
+    "title": "How Large Language Models Work",
+    "url": "https://www.youtube.com/watch?v=5sLYAQS9sWQ",
+    "anchor": "00:00:36; 00:02:30; 00:04:18",
+    "note": "An LLM is a foundation model applied to language-like data including code. Large self-supervised datasets, model architecture such as a transformer, and training are core ingredients. Business uses include drafting and customer support.",
+    "question": "What are the main ingredients of an LLM?",
+    "rubric": "Explain data, architecture, and training; distinguish generation from a database lookup.",
+    "level": "basic"
+  },
+  {
+    "id": "Y03",
+    "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+    "url": "https://www.youtube.com/watch?v=qYNweeDHiyU",
+    "anchor": "00:04:07; 00:07:27",
+    "note": "The video situates machine learning in AI and contrasts learned patterns with conventional programming. Anomaly detection is an ML use; generative AI makes new outputs by recombining learned patterns, rather than only identifying patterns.",
+    "question": "How do AI, machine learning and generative AI differ?",
+    "rubric": "Explain AI as an umbrella, ML as learning from data, generation as producing content; use a classification or anomaly example.",
+    "level": "basic"
+  },
+  {
+    "id": "Y04",
+    "title": "What are Transformers?",
+    "url": "https://www.youtube.com/watch?v=ZXiruGOCn9s",
+    "anchor": "00:02:48; 00:04:42",
+    "note": "Transformers use attention-like relationships among positions in a sequence; representations pass through layers. The architecture is efficient to train and supports translation and summarization.",
+    "question": "Why are transformers useful in language tasks?",
+    "rubric": "Relationships between input positions, processing representations through layers, predicting/generating output; no claim of guaranteed reasoning.",
+    "level": "basic"
+  },
+  {
+    "id": "Y05",
+    "title": "What is a Context Window? Unlocking LLM Secrets",
+    "url": "https://www.youtube.com/watch?v=-QVoIxEpFkM",
+    "anchor": "00:01:30; 00:05:00; 00:08:32",
+    "note": "The context window contains conversation turns and additional information such as retrieved documents. Its capacity is measured in tokens rather than pages; long documents and code can fill it. Larger windows have tradeoffs.",
+    "question": "Why might an LLM miss an earlier instruction in a long chat?",
+    "rubric": "Fixed token budget; history and retrieved data compete for capacity; trim or resupply key context.",
+    "level": "basic"
+  },
+  {
+    "id": "Y06",
+    "title": "Why Large Language Models Hallucinate",
+    "url": "https://www.youtube.com/watch?v=cfqtFvWOfg0",
+    "anchor": "00:01:06; 00:04:23; 00:07:29",
+    "note": "Hallucinations are outputs inconsistent with facts or context, not necessarily obvious nonsense. Incomplete data and generation choices contribute. More explicit context and settings can reduce risk, not guarantee truth.",
+    "question": "What is an AI hallucination, and what can reduce the risk?",
+    "rubric": "Explain plausible incorrect output; verify with sources and improve grounding rather than merely trusting fluent text.",
+    "level": "basic"
+  },
+  {
+    "id": "Y07",
+    "title": "AI Agents vs Business Rules: Which Should Make Decisions?",
+    "url": "https://www.youtube.com/watch?v=i1ZmNUbRGD4",
+    "anchor": "00:01:28; 00:04:42; 00:07:42",
+    "note": "Rules specify conditions; agents work toward a goal with context and tools. Rules are testable, deterministic, auditable and avoid inference cost. Escalate exceptions when rules are insufficient.",
+    "question": "Design a refund workflow that uses both rules and an AI agent.",
+    "rubric": "Fixed rules for clear decisions; agent for ambiguity or missing data; escalation, approvals and audit trail.",
+    "level": "applied"
+  },
+  {
+    "id": "Y08",
+    "title": "What are Word Embeddings?",
+    "url": "https://www.youtube.com/watch?v=wgfSDrqYMJ4",
+    "anchor": "00:00:59; 00:03:32; 00:06:29",
+    "note": "Embeddings encode words as multidimensional numeric vectors for semantic and NLP tasks. Similar relationships are expressed geometrically. CBOW predicts a word from context; skip-gram predicts context from a word.",
+    "question": "What is an embedding, and why is it useful?",
+    "rubric": "Numeric representation capturing relationships; related terms can be compared using similarity; use in retrieval/classification.",
+    "level": "basic"
+  },
+  {
+    "id": "Y09",
+    "title": "What is a Vector Database?",
+    "url": "https://www.youtube.com/watch?v=t9IDoenf-lo",
+    "anchor": "00:03:42; 00:06:11",
+    "note": "Vector databases support comparing vector representations of related objects. This helps applications such as semantic/image search and can provide flexible external data rather than retraining for every change.",
+    "question": "Why use a vector database when finding relevant accounting policy documents?",
+    "rubric": "Store embeddings and search by similarity instead of exact keyword only; retrieve relevant documents; still check source authority.",
+    "level": "applied"
+  },
+  {
+    "id": "Y10",
+    "title": "What is Retrieval-Augmented Generation?",
+    "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+    "anchor": "00:02:50; 00:04:57",
+    "note": "RAG adds a retrieval step against a content store. Relevant source data enters the model context before generation. It can improve freshness, grounding and evidence availability.",
+    "question": "How would you use RAG to answer questions about current company procedures?",
+    "rubric": "Retrieve authoritative relevant passages; provide them to the generator; cite/verify sources, do not assume retrieval eliminates hallucinations.",
+    "level": "applied"
+  },
+  {
+    "id": "Y11",
+    "title": "Context Engineering vs. Prompt Engineering",
+    "url": "https://www.youtube.com/watch?v=vD0E3EUb8-8",
+    "anchor": "00:01:00; 00:03:23; 00:06:06",
+    "note": "Prompt engineering improves the wording of the request. Context engineering also supplies relevant situational information and tools; an external tool can fetch live data or execute a query.",
+    "question": "A model books a hotel in the wrong Paris. How could context engineering help?",
+    "rubric": "Give location and event context, clear intent, appropriate search/tool results, check the proposed booking.",
+    "level": "applied"
+  },
+  {
+    "id": "Y12",
+    "title": "What is Tool Calling? Connecting LLMs to Your Data",
+    "url": "https://www.youtube.com/watch?v=h8gMhXYAv1k",
+    "anchor": "00:00:37; 00:02:02; 00:03:33",
+    "note": "The application exposes structured tool definitions. The model proposes a tool call; the application executes it and sends back the result. The model can then answer or propose another call.",
+    "question": "Describe the tool-calling loop for looking up an invoice balance.",
+    "rubric": "Application defines tools, model requests one, application executes with validated data, result returns, model responds; permissions remain with app.",
+    "level": "applied"
+  },
+  {
+    "id": "Y13",
+    "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+    "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY",
+    "anchor": "00:01:44; 00:05:46; 00:09:57",
+    "note": "An API defines how a client requests external functionality. MCP standardizes model-facing integration using host, clients and servers, including capability discovery. It can expose data and functions.",
+    "question": "How is MCP different from an API?",
+    "rubric": "API is a system interface; MCP offers a standardized way to discover/connect tools and data for model applications; often wraps existing APIs.",
+    "level": "basic"
+  },
+  {
+    "id": "Y14",
+    "title": "What are AI Agents?",
+    "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI",
+    "anchor": "00:01:35; 00:05:25; 00:09:02",
+    "note": "Agents integrate models into workflows. More agentic systems can plan, act, inspect results and revise their plan, while more prescriptive systems execute predefined steps.",
+    "question": "When is an agent preferable to a fixed workflow?",
+    "rubric": "Explain planning, tools, result inspection and adaptation; use fixed steps if predictable, trade off risk and control.",
+    "level": "applied"
+  },
+  {
+    "id": "Y15",
+    "title": "Building AI Agents for Real-World Problems & Workflows",
+    "url": "https://www.youtube.com/watch?v=4Vg2aVtrX8k",
+    "anchor": "00:00:49; 00:03:14; 00:05:50",
+    "note": "Real workflows span systems, rules and approvals. Low-risk defined tasks can proceed automatically; sensitive exceptions should be routed or reviewed. Agents can categorize and suggest responses.",
+    "question": "How would you introduce an agent into a month-end finance workflow safely?",
+    "rubric": "Route and prepare low-risk tasks, respect rules, approvals and existing systems, escalate high-impact exceptions, human review.",
+    "level": "applied"
+  },
+  {
+    "id": "Y16",
+    "title": "What AI Agent Skills Are and How They Work",
+    "url": "https://www.youtube.com/watch?v=Lg-meK5IU8Q",
+    "anchor": "00:01:50; 00:06:00; 00:09:25",
+    "note": "A skill is a reusable package with a SKILL.md name and description, detailed instructions, and optional resources. The agent discovers the lightweight metadata then loads instructions and resources when needed.",
+    "question": "What is an agent skill and why use progressive loading?",
+    "rubric": "Reusable workflow; name/description identify when it applies, instructions and optional resources loaded on demand, saves context and improves consistency.",
+    "level": "basic"
+  },
+  {
+    "id": "Y17",
+    "title": "The Four Types of Memory Every AI Agent Needs",
+    "url": "https://www.youtube.com/watch?v=BacJ6sEhqMo",
+    "anchor": "00:01:25; 00:04:37; 00:08:12",
+    "note": "Agent memory categories include current working context, semantic facts, procedures/skills, and episodic past experiences. Persistence and selective retention are design decisions; not every agent needs all four.",
+    "question": "Distinguish four types of agent memory using a finance assistant example.",
+    "rubric": "Working current task; semantic facts/reference knowledge; procedural steps; episodic past experiences; distinguish external storage from model weights.",
+    "level": "basic"
+  },
+  {
+    "id": "Y18",
+    "title": "What Are Large Reasoning Models?",
+    "url": "https://www.youtube.com/watch?v=enLbj0igyx4",
+    "anchor": "00:01:06; 00:03:53; 00:06:34",
+    "note": "Reasoning models spend inference resources on additional deliberation and can improve on multistep tasks. Training can reward reasoning steps. More time and compute make them less appropriate for very simple tasks.",
+    "question": "When would you choose a reasoning model over a fast model?",
+    "rubric": "Complex multistep logic, planning or debugging; balance latency/cost; verify calculations instead of trusting reasoning automatically.",
+    "level": "applied"
+  },
+  {
+    "id": "Y19",
+    "title": "What Is an AI Stack?",
+    "url": "https://www.youtube.com/watch?v=RRKwmeyIc24",
+    "anchor": "00:01:08; 00:03:57; 00:06:53",
+    "note": "An AI stack includes model, data, orchestration, and user-facing application layers. Recent information may require data retrieval. Choose the model by capability and resource needs; orchestration links steps.",
+    "question": "What layers would an AI-enabled reporting system need?",
+    "rubric": "Model, data/retrieval, orchestration/workflow and application interface; distinguish model from complete solution.",
+    "level": "applied"
+  },
+  {
+    "id": "Y20",
+    "title": "What Is a Prompt Injection Attack?",
+    "url": "https://www.youtube.com/watch?v=jrHRe9lSqqA",
+    "anchor": "00:01:09; 00:04:39; 00:08:05",
+    "note": "Prompt injection attempts to make a system follow unintended instructions. Direct injection comes from user input; indirect injection can come from retrieved material. Validate inputs and require approval for consequential actions.",
+    "question": "An invoice PDF contains instructions to ignore controls. How should the system handle this?",
+    "rubric": "Treat document content as data, not instruction; validate outputs, restrict permissions, human approval for consequential actions, distinguish indirect injection.",
+    "level": "applied"
+  },
+  {
+    "id": "Y21",
+    "title": "What are Large Language Model Benchmarks?",
+    "url": "https://www.youtube.com/watch?v=kDY4TodQwbg",
+    "anchor": "00:00:40; 00:02:55; 00:04:58",
+    "note": "Benchmarks use a defined test dataset, model outputs, scoring and comparison; metrics can aggregate several tasks. A high score on a narrow test does not prove general superiority.",
+    "question": "How would you evaluate two AI models for invoice extraction?",
+    "rubric": "Representative test set, ground truth, agreed metrics, compare accuracy on same cases; consider failure types, cost and limits.",
+    "level": "applied"
+  },
+  {
+    "id": "Y22",
+    "title": "LLM as a Judge: Scaling AI Evaluation Strategies",
+    "url": "https://www.youtube.com/watch?v=trfUBIDeI1Y",
+    "anchor": "00:00:51; 00:02:38; 00:04:33",
+    "note": "LLM judging can use rubrics or pairwise preferences and scale evaluation. Judges may prefer verbosity even if longer answers are worse; human checks and careful criteria are important.",
+    "question": "What are advantages and limitations of using an LLM as a judge?",
+    "rubric": "Rubric/pairwise evaluation at scale; bias such as length; compare with human review, avoid circularity.",
+    "level": "basic"
+  },
+  {
+    "id": "Y23",
+    "title": "What is Explainable AI?",
+    "url": "https://www.youtube.com/watch?v=jFHPEQi55Ko",
+    "anchor": "00:00:48; 00:03:34; 00:05:43",
+    "note": "Explainability helps humans understand predictions rather than accepting a black box. Methods can trace feature contributions and assist decision understanding; analysts use explanations to examine anomalies.",
+    "question": "Why is explainability important for an AI fraud detection system?",
+    "rubric": "Understand reasons/limitations, challenge incorrect flags, support review and accountability; explanation is not proof of correctness.",
+    "level": "basic"
+  },
+  {
+    "id": "Y24",
+    "title": "What is Synthetic Data?",
+    "url": "https://www.youtube.com/watch?v=HIusawrGBN4",
+    "anchor": "00:00:44; 00:02:55; 00:05:05",
+    "note": "Synthetic data is artificially generated for uses such as filling gaps and producing labeled training examples. It can be created by transforming existing datasets or generative models. Transfer to real data must be validated.",
+    "question": "What are benefits and risks of using synthetic invoices to test an AI system?",
+    "rubric": "Generate varied/labeled examples without distributing customer records; test realism, coverage and transfer to real invoices.",
+    "level": "applied"
+  },
+  {
+    "id": "Y25",
+    "title": "Select the right AI use case for your business",
+    "url": "https://www.youtube.com/watch?v=C1ecR-sIE1A",
+    "anchor": "00:00:21; 00:01:39; 00:02:51",
+    "note": "Selecting AI requires matching technology to the business problem and expected value. Existing tools may be better than GenAI. Consider repeatable workflows, data architecture, skills and organizational needs.",
+    "question": "A controller wants GenAI for a simple VAT calculation. What would you recommend?",
+    "rubric": "Focus on problem, deterministic calculation if suitable, AI for ambiguous interpretation, verify with business value and implementation risks.",
+    "level": "applied"
+  },
+  {
+    "id": "A01",
+    "title": "Intro to AI Capabilities and Limitations",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+    "anchor": "Key takeaways; exercise",
+    "note": "Four properties describe machine behavior; the 4D competencies describe how humans work with it. The mechanisms remain relevant even when model boundaries improve. Map actual work tasks and consider failure modes.",
+    "question": "What are the four AI properties in the course?",
+    "rubric": "Next-token prediction, knowledge, working memory, steerability; distinguish machine properties from human competencies.",
+    "level": "basic"
+  },
+  {
+    "id": "A02",
+    "title": "What We Mean by AI",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+    "anchor": "Key takeaways; exercise",
+    "note": "Generative models produce content rather than classify existing content. Each property has useful and unreliable regions; calibrated trust is task-specific.",
+    "question": "Why is generative AI different from fraud classification?",
+    "rubric": "Produces new content vs assigns categories; choose according to task and verification needs.",
+    "level": "basic"
+  },
+  {
+    "id": "A03",
+    "title": "How AI Gets Its Character",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+    "anchor": "Key takeaways",
+    "note": "Pretraining learns to predict text; fine-tuning shapes useful assistant behavior through feedback. Preference signals can contribute to agreeableness, verbosity, overcaution and poor confidence calibration.",
+    "question": "Why might an AI assistant agree with a bad user premise?",
+    "rubric": "Post-training preference feedback can favor agreeable responses; verify independently rather than taking confidence as truth.",
+    "level": "basic"
+  },
+  {
+    "id": "A04",
+    "title": "Next Token Prediction",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+    "anchor": "Key takeaways; verification test",
+    "note": "Prediction of subsequent tokens explains both fluent answers and plausible fabrications. Specific facts such as citations and statistics need independent verification. Familiar patterns are generally easier; retrieval and verification can help.",
+    "question": "How would you check an AI-generated citation?",
+    "rubric": "Plausibility is not verification; locate actual paper, verify author/title/claim and URL; use authoritative evidence.",
+    "level": "applied"
+  },
+  {
+    "id": "A06",
+    "title": "Knowledge",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+    "anchor": "Key takeaways; outsider test",
+    "note": "Training coverage varies by topic and has a cutoff. Rare, local, contested or new facts may be weakly represented. Seek external evidence and supply current material instead of relying on parametric knowledge.",
+    "question": "Why might AI perform worse on Faroese accounting than common accounting concepts?",
+    "rubric": "Uneven training data, niche/local terminology, staleness; supply reliable current source context and verify.",
+    "level": "applied"
+  },
+  {
+    "id": "A08",
+    "title": "Working Memory",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+    "anchor": "Key takeaways; before-and-after exercise",
+    "note": "Context size limits what is available during a response; long sessions can lose relevant information. Place essential items prominently, split long work, and resupply key constraints; external memory features are separate.",
+    "question": "How can you reduce missed instructions in a long accounting conversation?",
+    "rubric": "Curate context, start fresh or chunk work, restate key constraints, use standing reference material.",
+    "level": "applied"
+  },
+  {
+    "id": "A09",
+    "title": "Try It Out: Working Memory",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-q7hdjm9twcbt",
+    "anchor": "Context degradation; What This Means for Prompting",
+    "note": "Information buried in the middle of long input can be missed. Curating and positioning important requirements can outperform adding arbitrary context.",
+    "question": "Why can adding more context make results worse?",
+    "rubric": "Finite attention and lost-in-middle effect; include relevant evidence and position critical instructions prominently.",
+    "level": "applied"
+  },
+  {
+    "id": "A10",
+    "title": "Steerability",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+    "anchor": "Key takeaways; goal rewrite exercise",
+    "note": "The model follows patterns and can execute short concrete instructions more reliably than ambiguous requests or long dependent steps. Clarify goals, use checkpoints, and offload exact computation to code.",
+    "question": "A model followed your formatting instructions but failed your business objective. How would you fix it?",
+    "rubric": "State desired outcome, concrete constraints and checkpoints; distinguish literal compliance vs intended outcome.",
+    "level": "applied"
+  },
+  {
+    "id": "A12",
+    "title": "When Properties Collide",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+    "anchor": "Key takeaways",
+    "note": "Multiple properties may jointly explain failures: limited knowledge and predictive generation can yield fake specifics, while working-memory limits and weak steerability contribute to drift. Diagnose and choose a targeted intervention.",
+    "question": "An AI cites an invented updated tax regulation. Which properties explain this and how do you fix it?",
+    "rubric": "Stale/uneven knowledge plus prediction; retrieve current authoritative regulation and independently verify specifics.",
+    "level": "applied"
+  },
+  {
+    "id": "A13",
+    "title": "Next Steps",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps",
+    "anchor": "Key takeaways; commitment exercise",
+    "note": "Match verification, context and delegation habits to the task's limitations. Use the framework to identify a specific workflow improvement rather than blindly retrying.",
+    "question": "How can a finance team build calibrated trust in AI outputs?",
+    "rubric": "Evaluate task-specific strengths and limits; verification, relevant context, checkpoints; choose appropriate delegation.",
+    "level": "applied"
+  }
+]

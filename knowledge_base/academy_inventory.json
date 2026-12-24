@@ -1,0 +1,90 @@
+[
+  {
+    "id": "A01",
+    "title": "Intro to AI Capabilities and Limitations",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways; exercise"
+  },
+  {
+    "id": "A02",
+    "title": "What We Mean by AI",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/what-we-mean-by-ai",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways; exercise"
+  },
+  {
+    "id": "A03",
+    "title": "How AI Gets Its Character",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/how-ai-gets-its-character",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways"
+  },
+  {
+    "id": "A04",
+    "title": "Next Token Prediction",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-token-prediction",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways; verification test"
+  },
+  {
+    "id": "A05",
+    "title": "Try It Out: Next Token Prediction",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out",
+    "status": "interactive exercise not returned by public text retrieval; excluded from question pool; corresponding main lesson covered"
+  },
+  {
+    "id": "A06",
+    "title": "Knowledge",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/knowledge",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways; outsider test"
+  },
+  {
+    "id": "A07",
+    "title": "Try It Out: Knowledge",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-31vzkl2dgi907",
+    "status": "interactive exercise not returned by public text retrieval; excluded from question pool; corresponding main lesson covered"
+  },
+  {
+    "id": "A08",
+    "title": "Working Memory",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/working-memory",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways; before-and-after exercise"
+  },
+  {
+    "id": "A09",
+    "title": "Try It Out: Working Memory",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-q7hdjm9twcbt",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Context degradation; What This Means for Prompting"
+  },
+  {
+    "id": "A10",
+    "title": "Steerability",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/steerability",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways; goal rewrite exercise"
+  },
+  {
+    "id": "A11",
+    "title": "Try It Out: Steerability",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/try-it-out-y02xgkpa6wa7",
+    "status": "interactive exercise not returned by public text retrieval; excluded from question pool; corresponding main lesson covered"
+  },
+  {
+    "id": "A12",
+    "title": "When Properties Collide",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/when-properties-collide",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways"
+  },
+  {
+    "id": "A13",
+    "title": "Next Steps",
+    "url": "https://academy.claude.com/courses/ai-capabilities-and-limitations/next-steps",
+    "status": "source-grounded notes from accessible official lesson prose; embedded video/interactive component not independently transcribed",
+    "locator": "Key takeaways; commitment exercise"
+  }
+]
